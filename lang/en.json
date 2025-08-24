@@ -1,0 +1,6 @@
+{
+  "hello": {
+    "defaultMessage": "Hello",
+    "description": "The message to display in the app"
+  }
+}

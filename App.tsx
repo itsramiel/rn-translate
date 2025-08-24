@@ -1,5 +1,23 @@
+import en from './lang/en.json';
+import { createIntl, createIntlCache, defineMessage } from 'react-intl';
 import { StatusBar, StyleSheet, Text, useColorScheme } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+
+const hello = defineMessage({
+  id: 'hello',
+  defaultMessage: 'Hello',
+  description: 'The message to display in the app',
+});
+
+const cache = createIntlCache();
+
+const intl = createIntl(
+  {
+    locale: 'en-US',
+    messages: {},
+  },
+  cache,
+);
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
